@@ -31,25 +31,25 @@ typedef struct {
     OM_uint32 min_stat;
 } gssapi_client_state;
 
-int gssapi_error_desc(
+int gssapi_error_desc_V2(
     OM_uint32 maj_stat,
     OM_uint32 min_stat,
     char **desc
 );
 
-int gssapi_client_init(
+int gssapi_client_init_V2(
     gssapi_client_state *client,
     char* spn,
     char* username,
     char* password
 );
 
-int gssapi_client_username(
+int gssapi_client_username_V2(
     gssapi_client_state *client,
     char** username
 );
 
-int gssapi_client_negotiate(
+int gssapi_client_negotiate_V2(
     gssapi_client_state *client,
     void* input,
     size_t input_length,
@@ -57,7 +57,7 @@ int gssapi_client_negotiate(
     size_t* output_length
 );
 
-int gssapi_client_wrap_msg(
+int gssapi_client_wrap_msg_V2(
     gssapi_client_state *client,
     void* input,
     size_t input_length,
@@ -65,7 +65,7 @@ int gssapi_client_wrap_msg(
     size_t* output_length
 );
 
-int gssapi_client_destroy(
+int gssapi_client_destroy_V2(
     gssapi_client_state *client
 );
 
